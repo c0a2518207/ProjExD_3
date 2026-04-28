@@ -213,7 +213,7 @@ def main():
             beam.update(screen)  
         for bomb in bombs:  
             bomb.update(screen)
-            score.update(screen)  # updateメソッドを呼び出してスコアを描画
+        score.update(screen)  # updateメソッドを呼び出してスコアを描画（issue修正済み）
         pg.display.update()
         tmr += 1
         clock.tick(50)
